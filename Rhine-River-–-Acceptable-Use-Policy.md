@@ -6,10 +6,10 @@ The Rhine River Acceptable Use Policy outlines the guidelines and expectations f
 ## 2. Purpose
 
 The purpose of this policy is to:
-• Ensure the proper use of information technology resources within the organization.
-• Protect the organization's assets and sensitive information from unauthorized access or misuse.
-• Establish guidelines for acceptable behavior and to prevent behavior that could damage the organization's reputation or violate legal and regulatory requirements.
-• Provide clarity and direction for all employees, contractors, and other authorized users of Rhine River's information technology resources.
+* Ensure the proper use of information technology resources within the organization.
+* Protect the organization's assets and sensitive information from unauthorized access or misuse.
+* Establish guidelines for acceptable behavior and to prevent behavior that could damage the organization's reputation or violate legal and regulatory requirements.
+* Provide clarity and direction for all employees, contractors, and other authorized users of Rhine River's information technology resources.
 
 ## 3. Scope
 
