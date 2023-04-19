@@ -3,25 +3,25 @@
 
 **As a part of Rhine River's commitment to maintain a safe and secure environment for our Rhine River’s employees and clients,** **as well as to** **ensure the confidentiality, integrity, and availability of our business information and email systems. Therefore, we have developed this email policy to help everyone understand their responsibilities when using company email systems. This policy applies to all Rhine River’s employees and contractors who use company email systems, including but not limited to email clients, servers, mobile devices, and web-based email platforms.**
 
-**1.** **Overview**
+## **1.** **Overview**
 
 This policy outlines the proper use of company email systems, including external and personal email accounts, confidential data and email, company administration of email, prohibited actions, and the applicability of other policies.
 
 **Rhine River is hereinafter referred to as "the company."**
 
-**2.** **Purpose**
+## **2.** **Purpose**
 
 The purpose of this policy is to ensure that company email systems are used in a manner that is consistent with our values, mission, and legal obligations. We want to protect the privacy and confidentiality of our Rhine River’s employees, clients, and business partners while minimizing the risk of email-related threats such as phishing, malware, and data leakage.
 
 We also aim to promote the efficient and effective use of email while safeguarding the company's information assets and protecting the privacy of our Rhine River’s employees.
 
-**3.** **Scope**
+## **3.** **Scope**
 
 This policy applies to all Rhine River’s employees (whether they are full-time, part-time, or temporary) and contractors who use company email systems to communicate with other Rhine River’s employees, clients, vendors, and other third parties. This policy also applies to external and personal email accounts used for company business, as well as any email communications that involve confidential data.
 
-**4.** **Policy**
+## **4.** **Policy**
 
-**4.1 Proper Use of Company Email Systems**
+### **4.1 Proper Use of Company Email Systems**
 
 **_4.1.1 Sending Email_**
 
@@ -71,7 +71,7 @@ Rhine River’s employees who access company email systems from their personal m
 
 Rhine River’s employees should comply with all applicable laws, regulations, and industry standards when using company email systems.
 
-**4.2 External and/or Personal Email Accounts**
+## **4.2 External and/or Personal Email Accounts**
 
 Rhine River’s employees may have external and/or personal email accounts. The following guidelines apply to the use of external and/or personal email accounts:
 
@@ -87,7 +87,7 @@ Rhine River’s employees are not permitted to access their external and/or pers
 
 Rhine River’s employees may use their external and/or personal email accounts for personal reasons during their lunch breaks or outside working hours.
 
-**4.3 Confidential Data and Email**
+### **4.3 Confidential Data and Email**
 
 Confidential data should not be sent via email. The following guidelines apply to the use of email to communicate confidential data:
 
@@ -99,7 +99,7 @@ Passwords must not be sent via email.
 
 Confidential data should only be sent via email if it is encrypted.
 
-**4.4 Company Administration of Email**
+### **4.4 Company Administration of Email**
 
 The company reserves the right to monitor and filter emails sent through its email systems to  ensure compliance with this policy and applicable laws and regulations. The following sections describe the company's administration of email:
 
@@ -139,7 +139,7 @@ Upon termination of employment or contract, the employee's email account will be
 
 Rhine River’s employees should comply with the company's email storage limits and delete unnecessary emails to free up space.
 
-**4.5 Prohibited Actions**
+### **4.5 Prohibited Actions**
 
 The following actions are strictly prohibited when using company email systems:
 
@@ -151,15 +151,15 @@ Rhine River’s employees should not leak confidential information through email
 
 Rhine River’s employees should not send emails with large attachments that may overload the email system or cause other technical issues.
 
-**4.6 Applicability of Other Policies**
+### **4.6 Applicability of Other Policies**
 
 This policy should be read in conjunction with other company policies and procedures, including the Acceptable Use Policy and the Information Security Policy. In the event of any conflicts or inconsistencies, this policy will prevail.
 
-**5.** **Enforcement**
+## **5.** **Enforcement**
 
 Failure to comply with this policy may result in disciplinary action, including, but not limited to, verbal or written warnings, suspension, termination of employment or contract, or legal action.
 
-**6.** **Definitions**
+## **6.** **Definitions**
 
 The following definitions apply to this policy:
 
@@ -169,7 +169,7 @@ The following definitions apply to this policy:
 
 - Encryption: a process of converting plaintext into ciphertext to protect data from unauthorized access.
 
-**7.** **Revision History**
+## **7.** **Revision History**
 
 This policy will be reviewed annually and updated as necessary. Any changes to this policy will be communicated to all employees and third-party partners who have access to confidential data.
 
