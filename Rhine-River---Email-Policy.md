@@ -1,3 +1,4 @@
+# Rhine River - Email Policy
 **Rhine River** **– Email Policy**
 
 **As a part of Rhine River's commitment to maintain a safe and secure environment for our Rhine River’s employees and clients,** **as well as to** **ensure the confidentiality, integrity, and availability of our business information and email systems. Therefore, we have developed this email policy to help everyone understand their responsibilities when using company email systems. This policy applies to all Rhine River’s employees and contractors who use company email systems, including but not limited to email clients, servers, mobile devices, and web-based email platforms.**
