@@ -1,23 +1,23 @@
 # Rhine River - Information Security Policy
-**1.** **Overview**
+## **1.** **Overview**
 
 RhineRiver recognizes the importance of information security and is committed to protecting its confidential, proprietary, and sensitive information from unauthorized access, use, disclosure, modification, destruction, or disruption. This Information Security Policy provides the framework for protecting the organization's information and ensuring its availability, integrity, and confidentiality.
 
-**2.** **Purpose**
+## **2.** **Purpose**
 
 The purpose of this Information Security Policy is to establish guidelines and procedures for protecting RhineRiver's information assets from threats, vulnerabilities, and risks. This policy is intended to ensure compliance with relevant laws, regulations, and contractual obligations, promote security awareness and training, establish accountability and responsibility for information security, and provide a framework for continuous improvement.
 
-**3.** **Policy Statement**
+## **3.** **Policy Statement**
 
 RhineRiver is committed to protecting its information assets and maintaining the confidentiality, integrity, and availability of information. The organization will identify and assess information security risks, implement appropriate security controls, monitor and measure the effectiveness of those controls, and continually improve the information security management system.
 
-**4.** **Policy Sections and Clauses**
+## **4.** **Policy Sections and Clauses**
 
-**4.1 Document Description**
+### **4.1 Document Description**
 
 This Information Security Policy applies to all employees, contractors, vendors, and third parties who have access to RhineRiver's information assets. The policy covers all forms of information, including but not limited to electronic, physical, and verbal information. This policy is supported by other security policies and procedures, including but not limited to access control, incident response, and business continuity.
 
-**4.2 Objectives and Achievement Plan**
+### **4.2 Objectives and Achievement Plan**
 
 **_4.2.1 The objectives of this Information Security Policy are to:_**
 
@@ -51,7 +51,7 @@ This Information Security Policy applies to all employees, contractors, vendors,
 
 - Establishing a process for continuous improvement
 
-**4.3 Risk Management Framework**
+### **4.3 Risk Management Framework**
 
 RhineRiver has implemented a risk management framework to identify, assess, and mitigate information security risks. The risk management framework includes the following steps:
 
@@ -67,7 +67,7 @@ RhineRiver has implemented a risk management framework to identify, assess, and 
 
 - Continuously improve the risk management process
 
-**4.4 Security Awareness Program**
+### **4.4 Security Awareness Program**
 
 RhineRiver provides regular security awareness training to employees, contractors, and other relevant parties to ensure they understand their roles and responsibilities in maintaining information security. The security awareness program includes the following:
 
@@ -79,7 +79,7 @@ RhineRiver provides regular security awareness training to employees, contractor
 
 - Regular security awareness reminders
 
-**4.5 Competence**
+### **4.5 Competence**
 
 RhineRiver ensures that employees and contractors have the necessary knowledge, skills, and abilities to perform their job functions securely. Competence is ensured through the following:
 
@@ -91,7 +91,7 @@ RhineRiver ensures that employees and contractors have the necessary knowledge, 
 
 - Providing resources to maintain and improve employee and contractor competencies
 
-**4.6 Monitoring, Measurement, Analysis and Evaluation**
+### **4.6 Monitoring, Measurement, Analysis and Evaluation**
 
 RhineRiver monitors and measures the effectiveness of its information security management system through the following activities:
 
@@ -105,7 +105,7 @@ RhineRiver monitors and measures the effectiveness of its information security m
 
 - Continual evaluation
 
-**4.7** **Continual Improvement**
+### **4.7** **Continual Improvement**
 
 RhineRiver is committed to continuously improving its information security management system. The organization will achieve this through the following activities:
 
@@ -119,7 +119,7 @@ RhineRiver is committed to continuously improving its information security manag
 
 - Encouraging employee and contractor feedback and suggestions for improvement
 
-**4.8 Compliance with legal and contractual requirements**
+### **4.8 Compliance with legal and contractual requirements**
 
 RhineRiver is committed to complying with all relevant laws, regulations, and contractual obligations related to information security. The organization will achieve this through the following activities:
 
@@ -131,18 +131,18 @@ RhineRiver is committed to complying with all relevant laws, regulations, and co
 
 - Reporting any suspected or known compliance violations to management
 
-**4.9 Review**
+### **4.9 Review**
 
 This Information Security Policy will be reviewed at least annually by the Information Security Officer and other relevant parties to ensure it remains relevant and effective. Any necessary updates will be made and communicated to all employees and contractors.
 
-**4.10 Communication**
+### **4.10 Communication**
 
 This Information Security Policy will be communicated to all employees, contractors, vendors, and third parties who have access to RhineRiver's information assets. The policy will be made available on the company intranet and will be included in new employee and contractor orientation.
 
-**5.** **Enforcement**
+## **5.** **Enforcement**
 
 Any employee or contractor who violates this Information Security Policy will be subject to disciplinary action, up to and including termination of employment or contract. Any suspected or known violations of the policy should be reported to management or the Information Security Officer.
 
-**6.** **Revision History**
+## **6.** **Revision History**
 
 - Initial version: March 29, 2023. Created by Tiep Bui.
